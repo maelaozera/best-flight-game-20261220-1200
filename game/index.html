@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyward Rings — island flight game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    background: #0d2c47;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: radial-gradient(1200px 700px at 50% 18%, #2e6fd8 0%, #123a5e 55%, #081c30 100%);
+  }
+  .frame {
+    width: min(1280px, 100vw, calc(100vh * 16 / 9));
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 2px rgba(160, 220, 255, 0.35);
+    background: #7db8ee;
+    cursor: crosshair;
+    touch-action: none;
+  }
+</style>
+</head>
+<body>
+  <main class="frame">
+    <canvas id="game" width="1280" height="720" aria-label="Skyward Rings flight game"></canvas>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
